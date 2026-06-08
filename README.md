@@ -20,14 +20,9 @@ A lightweight daemon that displays your currently playing Apple Music track as D
 
 When playing a song, Discord displays:
 
-```
-🎵 Listening to Apple Music
+<img width="330" height="455" alt="image" src="https://github.com/user-attachments/assets/4ee1c3c6-62a6-4b0a-80eb-c96e3df1b230" />
+<img width="466" height="196" alt="image" src="https://github.com/user-attachments/assets/7d0d8725-743a-42e1-bed3-815a1f38814c" />
 
-Song Title
-Artist Name • Album Name
-
-[Progress Bar]
-```
 
 **Fields:**
 - **Activity**: 🎵 Listening to Apple Music
