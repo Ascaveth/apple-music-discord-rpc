@@ -248,6 +248,43 @@ dart compile exe bin/apple_music_discord_rpc.dart -o apple-music-discord-rpc
 - Check your Imgur Client ID is correct
 - Ensure you have internet connectivity
 
+## Planned Features
+
+### 🎨 Dynamic Album Artwork in Discord Rich Presence
+
+**Status:** Research/Exploration Phase
+
+**Description:**
+Display the actual album artwork as the large image in Discord Rich Presence instead of just showing the album name as text.
+
+**Current Limitation:**
+Discord's Rich Presence API requires images to be pre-registered as application assets in the Discord Developer Portal. External URLs for images are not natively supported by the `dart_discord_presence` package.
+
+**Potential Solutions:**
+
+1. **Direct URL Support** (Pending Discord API Update)
+   - If Discord adds support for external URLs, the Imgur service is already in place
+   - Album artwork is being extracted and uploaded to Imgur
+   - Would only require a library update to support direct URL display
+
+2. **Custom RPC Implementation**
+   - Implement raw WebSocket connection to Discord's Gateway
+   - Bypass the `dart_discord_presence` library limitations
+   - Higher complexity, potential API TOS concerns
+
+3. **Pre-uploaded Asset Strategy**
+   - User manually uploads album artwork to Discord Developer Portal
+   - App references by asset name
+   - Not practical for dynamically changing artwork
+
+**Current Workaround:**
+- Album name is displayed as the "large image text" in Discord
+- Album artwork is extracted and uploaded to Imgur (for future use)
+- Artwork files are cached locally for potential features (tray icon, etc.)
+
+**When this will be implemented:**
+This feature depends on Discord's API supporting external URLs for Rich Presence images. The Imgur service and artwork extraction are already in place, so implementation will be straightforward once Discord adds support.
+
 ## License
 
 MIT License - See [LICENSE](LICENSE) for details.
