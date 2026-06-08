@@ -250,7 +250,7 @@ dart compile exe bin/apple_music_discord_rpc.dart -o apple-music-discord-rpc
 
 ## Planned Features
 
-### 🎨 Dynamic Album Artwork in Discord Rich Presence
+### Dynamic Album Artwork in Discord Rich Presence
 
 **Status:** Research/Exploration Phase
 
