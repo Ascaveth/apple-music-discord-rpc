@@ -1,0 +1,19 @@
+# Build output
+apple-music-discord-rpc
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+~/Library/Logs/apple-music-discord-rpc/
+
+# Temp files
+*.log
+.DS_Store
+
+# Personal config (use config.example.json)
+# config.json
+
+# Artwork cache
+artwork/

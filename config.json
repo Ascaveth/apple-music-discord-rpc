@@ -1,0 +1,5 @@
+{
+  "discordClientId": "YOUR_CLIENT_ID_HERE",
+  "pollingIntervalSeconds": 2,
+  "logPath": "~/Library/Logs/apple-music-discord-rpc"
+}

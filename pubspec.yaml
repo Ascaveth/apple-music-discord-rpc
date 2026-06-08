@@ -1,0 +1,22 @@
+name: apple_music_discord_rpc
+description: A lightweight daemon that displays your currently playing Apple Music track as Discord Rich Presence.
+version: 1.0.0
+publish_to: 'none'
+
+executables:
+  apple_music_discord_rpc:
+    name: apple_music_discord_rpc
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  dart_discord_presence: ^1.2.0
+  logging: ^1.2.0
+  http: ^1.1.0
+  crypto: ^3.0.3
+
+dev_dependencies:
+
+platforms:
+  - macos
