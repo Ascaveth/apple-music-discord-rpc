@@ -1,6 +1,0 @@
-{
-  "discordClientId": "YOUR_CLIENT_ID_HERE",
-  "imgurClientId": "YOUR_IMGUR_CLIENT_ID",
-  "pollingIntervalSeconds": 2,
-  "logPath": "~/Library/Logs/apple-music-discord-rpc"
-}
